@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Practice Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">DevOps<span>Hub</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#pipeline">Pipeline</a>
+      <a href="#tools">Tools</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">LEARN • BUILD • DEPLOY</p>
+      <h1>My DevOps Practice Project</h1>
+      <p class="intro">A simple website deployed using GitHub, Jenkins, Docker, and AWS EC2.</p>
+      <a class="button" href="#pipeline">Explore the pipeline</a>
+    </section>
+
+    <section class="section" id="pipeline">
+      <h2>CI/CD Pipeline</h2>
+      <p class="section-intro">These are the main steps in this practice project.</p>
+      <div class="cards">
+        <article class="card"><span class="number">01</span><h3>Code</h3><p>Update the website files and push the changes to GitHub.</p></article>
+        <article class="card"><span class="number">02</span><h3>Build</h3><p>Jenkins checks out the source code and builds a Docker image.</p></article>
+        <article class="card"><span class="number">03</span><h3>Deploy</h3><p>Docker runs the website in an Nginx container on the EC2 server.</p></article>
+        <article class="card"><span class="number">04</span><h3>Verify</h3><p>Jenkins checks that the deployed website responds successfully.</p></article>
+      </div>
+    </section>
+
+    <section class="section tools" id="tools">
+      <h2>Tools Used</h2>
+      <div class="tags">
+        <span>Git</span><span>GitHub</span><span>Jenkins</span><span>Docker</span><span>Linux</span><span>AWS EC2</span><span>Nginx</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About This Project</h2>
+      <p>This is a beginner-friendly static website for practising a basic CI/CD workflow. Make a small change, push it to GitHub, and run the Jenkins pipeline to build and deploy a new version.</p>
+    </section>
+  </main>
+
+  <footer>DevOps Practice Hub · Built for learning</footer>
+</body>
+</html>

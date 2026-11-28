@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+:root { --navy: #14213d; --blue: #2563eb; --pale: #eef4ff; --ink: #253047; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: #f8faff; line-height: 1.6; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px 8%; background: white; box-shadow: 0 2px 14px #14213d12; }
+.logo { font-size: 1.35rem; font-weight: 800; color: var(--navy); }
+.logo span { color: var(--blue); }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+nav a:hover { color: var(--blue); }
+.hero { padding: 92px 8% 100px; text-align: center; background: linear-gradient(135deg, #eaf1ff, #ffffff); }
+.eyebrow { color: var(--blue); font-weight: 800; letter-spacing: 3px; font-size: .78rem; }
+h1 { max-width: 800px; margin: 12px auto; color: var(--navy); font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.1; }
+.intro { max-width: 650px; margin: 18px auto 28px; color: #59657a; font-size: 1.1rem; }
+.button { display: inline-block; padding: 12px 22px; color: white; background: var(--blue); border-radius: 8px; text-decoration: none; font-weight: 700; }
+.button:hover { background: #1d4ed8; }
+.section { padding: 65px 8%; }
+.section h2 { margin: 0 0 8px; color: var(--navy); font-size: 2rem; text-align: center; }
+.section-intro { text-align: center; color: #68748a; margin: 0 0 28px; }
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.card { padding: 24px; background: white; border: 1px solid #e2e9f5; border-radius: 14px; box-shadow: 0 8px 24px #14213d08; }
+.number { color: var(--blue); font-weight: 800; }
+.card h3 { color: var(--navy); margin: 8px 0; }
+.card p, .about p { color: #647087; }
+.tools { background: var(--pale); }
+.tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.tags span { padding: 9px 16px; background: white; color: var(--blue); border: 1px solid #d8e4ff; border-radius: 30px; font-weight: 700; }
+.about p { max-width: 760px; margin: 18px auto 0; text-align: center; }
+footer { padding: 22px; text-align: center; background: var(--navy); color: #dce6ff; }
+@media (max-width: 850px) { .cards { grid-template-columns: repeat(2, 1fr); } .topbar { padding: 16px 5%; } }
+@media (max-width: 560px) { .topbar { flex-direction: column; } nav { justify-content: center; gap: 14px; } .cards { grid-template-columns: 1fr; } .hero { padding: 65px 6%; } .section { padding: 48px 6%; } }
